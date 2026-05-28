@@ -1,0 +1,77 @@
+<!DOCTYPE html>
+<html lang="en">
+
+  <head>
+    <meta charset="UTF-8">
+    <title>Untitled</title>
+    <meta name="viewport" content="width=device-width, initial-scale=1.0"><link rel="stylesheet" href="/style.css">
+  </head>
+
+  <body>
+    <!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Convertisseur Tactile Interactif</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <div class="app-container">
+        <h1>CONVERTISSEUR EXPRESS</h1>
+
+        <div class="input-group">
+            <label>1. Catégorie</label>
+            <select id="category">
+                <option value="distance">🌐 Distance</option>
+                <option value="weight">⚖️ Poids</option>
+                <option value="temperature">🌡️ Température</option>
+            </select>
+        </div>
+
+        <div class="input-group">
+            <label>2. Conversion</label>
+            <select id="conversion-type"></select>
+        </div>
+
+        <div class="zone-affichage">
+            <div class="ligne-calcul">
+                <span>Saisie :</span>
+                <div><span id="valeur-ecran" style="font-weight:bold; color:white;">0</span> <span id="unite-depart" class="unite"></span></div>
+            </div>
+            <div class="ligne-resultat">
+                <span class="unite">Converti en :</span>
+                <div>
+                    <span class="grand-chiffre" id="result-value">0</span>
+                    <span id="unite-arrivee" class="unite"></span>
+                </div>
+            </div>
+        </div>
+
+        <div class="pave-numerique" id="pave">
+            <button class="btn-touche btn-action" data-val="C">C</button>
+            <button class="btn-touche btn-action" data-val="back">⌫</button>
+            <button class="btn-touche" data-val="+/-">+/-</button>
+            <button class="btn-touche" data-val="7">7</button>
+            <button class="btn-touche" data-val="8">8</button>
+            <button class="btn-touche" data-val="9">9</button>
+            <button class="btn-touche" data-val="4">4</button>
+            <button class="btn-touche" data-val="5">5</button>
+            <button class="btn-touche" data-val="6">6</button>
+            <button class="btn-touche" data-val="1">1</button>
+            <button class="btn-touche" data-val="2">2</button>
+            <button class="btn-touche" data-val="3">3</button>
+            <button class="btn-touche" style="grid-column: span 2;" data-val="0">0</button>
+            <button class="btn-touche" data-val=".">.</button>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
+T
+    <script src="/script.js"></script>
+  </body>
+
+</html>
